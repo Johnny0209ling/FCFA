@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+fraud_federated_learning/data/creditcard.csv
+fraud_federated_learning/results/
+*.zip
+*.7z
+
